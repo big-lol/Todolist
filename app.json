@@ -1,5 +1,9 @@
 {
   "expo": {
+    "scheme": "TODOLIST",
+    "experiments": {
+      "typedRoutes": true
+    },
     "name": "TODOLIST",
     "slug": "TODOLIST",
     "version": "1.0.0",
@@ -20,10 +24,16 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.n4s53rs1m0n.todolist"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "78496d66-372e-4e37-9e2f-bb51b8dd73a7"
+      }
     }
   }
 }
